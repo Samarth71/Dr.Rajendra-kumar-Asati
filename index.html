@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dr. Rajendra Kumar Asati</title>
+  <style>
+    /* Global Styles */
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0; padding: 0;
+      background: #f4f7f9;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(to right, #2a9d8f, #264653);
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 3em;
+      margin: 0;
+    }
+    header p {
+      font-size: 1.3em;
+      margin-top: 15px;
+    }
+    nav {
+      background: #264653;
+      padding: 15px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      color: white;
+      margin: 0 20px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #e9c46a;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+      color: #264653;
+      margin-bottom: 20px;
+      font-size: 2em;
+    }
+    .services, .experience {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      flex: 1;
+      min-width: 250px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    }
+    form {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    form input, form textarea {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 1em;
+    }
+    form button {
+      background: #2a9d8f;
+      color: white;
+      border: none;
+      padding: 14px 22px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 1em;
+      transition: background 0.3s;
+    }
+    form button:hover {
+      background: #264653;
+    }
+    .contact-options {
+      text-align: center;
+      margin-top: 20px;
+    }
+    .contact-options a {
+      display: inline-block;
+      margin: 10px;
+      padding: 12px 20px;
+      background: #e76f51;
+      color: white;
+      border-radius: 5px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+    .contact-options a:hover {
+      background: #d35400;
+    }
+    footer {
+      background: #264653;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <header>
+    <h1>Dr. Rajendra Kumar Asati</h1>
+    <p>Experienced Doctor with 25+ Years of Dedicated Service</p>
+    <p>Providing care for all patients with compassion and trust</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#experience">Experience</a>
+    <a href="#appointment">Appointment</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Dr. Asati</h2>
+    <p>
+      Dr. Rajendra Kumar Asati is a respected doctor with over 25 years of experience in healthcare. 
+      He has successfully treated countless patients across general medicine and preventive care. 
+      His philosophy is simple: every patient deserves personalized attention. 
+      If a case requires specialized treatment, Dr. Asati ensures proper guidance and referral to the right specialist.
+    </p>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services">
+    <h2>Services</h2>
+    <div class="services">
+      <div class="card">
+        <h3>General Consultation</h3>
+        <p>Health check-ups and medical advice for all age groups.</p>
+      </div>
+      <div class="card">
+        <h3>Preventive Care</h3>
+        <p>Vaccinations, screenings, and lifestyle guidance for long-term health.</p>
+      </div>
+      <div class="card">
+        <h3>Chronic Disease Management</h3>
+        <p>Support for conditions like diabetes, hypertension, and heart disease.</p>
+      </div>
+      <div class="card">
+        <h3>Specialist Referrals</h3>
+        <p>Guidance and prescriptions for patients requiring specialized medical care.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="experience">
+      <div class="card">
+        <h3>25+ Years in Practice</h3>
+        <p>Decades of experience in treating diverse patient cases with compassion.</p>
+      </div>
+      <div class="card">
+        <h3>Patient-Centered Approach</h3>
+        <p>Every patient is treated with care, respect, and personalized attention.</p>
+      </div>
+      <div class="card">
+        <h3>Trusted in Community</h3>
+        <p>Serving patients at Kachwani Bus Stop and Berdipar with dedication.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Appointment Section -->
+  <section id="appointment">
+    <h2>Book an Appointment</h2>
+    <form id="appointmentForm" action="https://formspree.io/f/yourFormID" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <input type="tel" name="phone" placeholder="Your Phone Number" required>
+      <textarea name="message" rows="4" placeholder="Describe your health concern" required></textarea>
+      <button type="submit">Submit Appointment Request</button>
+    </form>
+
+    <div class="contact-options">
+      <p>Or contact directly:</p>
+      <a href="tel:+919637604170">📞 Call: 9637604170</a>
+      <a href="mailto:rajendrakumarasati37@gmail.com">📧 Email</a>
+      <a href="https://wa.me/919637604170?text=Hello%20Dr.%20Asati,%20I%20would%20like%20to%20book%20an%20appointment." target="_blank">💬 WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p><strong>Clinic Locations:</strong></p>
+    <ul>
+      <li>Kachwani Bus Stop</li>
+      <li>Berdipar</li>
+    </ul>
+    <iframe src="https://maps.google.com/maps?q=Kachwani%20Bus%20Stop%20Berdipar&output=embed" width="100%" height="300"></iframe>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Dr. Raj
